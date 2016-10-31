@@ -12,3 +12,5 @@
 
 
 Package Control 主文件下载地址：[https://github.com/wbond/sublime_package_control](https://github.com/wbond/sublime_package_control)
+
+即：解压之后，把里面的文件放在Installed Packages文件里面
